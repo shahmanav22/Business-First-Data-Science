@@ -4,6 +4,14 @@
 
 This project presents an end-to-end business analytics solution for an e-commerce company using Data Science and Machine Learning. It combines customer segmentation, customer lifetime value estimation, sales forecasting, and business intelligence to support strategic decision-making.
 
+## Dataset
+
+Due to GitHub's file size limitations, the dataset is not included in this repository.
+
+You can download it from Kaggle:
+
+https://www.kaggle.com/datasets/vijayuv/onlineretail
+
 ## Business Problem
 
 The company wants to:
